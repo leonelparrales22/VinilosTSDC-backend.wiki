@@ -10,3 +10,8 @@
 | HU06 - Consultar la información detallada de coleccionista | 5 puntos             | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Consumir endpoint API para listar canciones asociadas al coleccionista. <br> 4. Agregar funcionalidad botón "Atrás" para redireccionar a pantalla "Listado de Coleccionistas".                                                                      | SP3   |
 | HU07 - Crear un álbum                                      | 8 puntos             | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Consumir endpoint API para listar canciones. <br> 4. Agregar validaciones a campos del formulario. <br> 5. Consumir endpoint API para crear álbum. <br> 6. Agregar funcionalidad botón "Atrás" y "Guardar" para redireccionar a pantalla "Vinilos". | SP3   |
 | HU08 - Asociar tracks con un álbum                         | 3 puntos             | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Agregar funcionalidad botón "Atrás" y "Guardar" para redireccionar a pantalla "Crear álbum".                                                                                                                                                        | SP3   |
+
+
+## Wireframe
+
+[Prototipo de navegación APP Vinilos - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97944757)
