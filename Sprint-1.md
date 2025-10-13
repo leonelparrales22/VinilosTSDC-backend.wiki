@@ -1,1 +1,6 @@
-Sprint 1
+# Sprint Backlog
+
+| H.U                                                   | Tareas                                                                                                                                                                                                                                                                            |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| HU01 - Consultar catálogo de álbumes                  | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Consumir endpoint API para listar álbumes. <br> 4. Agregar funcionalidad para filtrar por nombre de álbum. <br> 5. Agregar funcionalidad botón "Atrás" para redireccionar a pantalla "Vinilos". |
+| HU02 - Consultar la información detallada de un álbum | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Consumir endpoint API para listar tracks de álbum. <br> 4. Agregar funcionalidad botón "Atrás" para redireccionar a pantalla "Albumes".                                                         |
