@@ -15,3 +15,10 @@
 ## Wireframe
 
 [Prototipo de navegación APP Vinilos - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97944757)
+
+## Franja de reunión
+⚠️ **Obligatorio:**  
+Cada equipo debe acordar una **franja horaria de trabajo los lunes** (mínimo **1 hora**).
+
+🕔 **Horario del equipo:**  
+**Lunes de 5:00 p.m. a 6:00 p.m.**
