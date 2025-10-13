@@ -23,6 +23,6 @@ Cada equipo debe acordar una **franja horaria de trabajo los lunes** (mínimo **
 🕔 **Horario del equipo:**  
 **Lunes de 5:00 p.m. a 6:00 p.m.**
 
-##Reglas de trabajo
+## Reglas de trabajo
 
 [Reglas y Compromisos Ing de Software Móviles.pdf](https://github.com/user-attachments/files/22875263/Contrato-Equipo.pdf)
