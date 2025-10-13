@@ -25,6 +25,4 @@ Cada equipo debe acordar una **franja horaria de trabajo los lunes** (mínimo **
 
 ##Reglas de trabajo
 
-# Contrato Equipo
-
 [Reglas y Compromisos Ing de Software Móviles.pdf](https://github.com/user-attachments/files/22875263/Contrato-Equipo.pdf)
