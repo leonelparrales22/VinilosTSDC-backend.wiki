@@ -6,3 +6,7 @@
 | Danny Zamorano Vallejo              | d.zamorano@uniandes.edu.co   |
 | Cristhian Sneider Contreras Barrera | c.contrerasb@uniandes.edu.co |
 | Maycol Steven Avendaño Niño         | m.avendanon@uniandes.edu.co  |
+
+# Bitácora Reuniones Grupales
+### Semana 1
+- [Acta de Reunión - Semana 1.pdf](https://github.com/user-attachments/files/22875173/Acta.de.Reunion.-.Semana.1.pdf)
