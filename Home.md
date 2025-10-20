@@ -27,8 +27,11 @@ Integrantes
 
 - [Acta de Reunión - Semana 2.pdf](https://github.com/user-attachments/files/22993555/Acta.de.Reunion.-.Semana.2.pdf)
 - [Inception](Inception)
+- [Wireframes Navegación - App Vinilos TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985921)
 
 ## Sprint Backlog
+
+[GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
 
 - [Sprint 1](Sprint-1)
 - [Sprint 2](Sprint-2)
