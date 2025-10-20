@@ -14,3 +14,4 @@
 # Bitácora Reuniones Grupales
 ### Semana 1
 - [Acta de Reunión - Semana 1.pdf](https://github.com/user-attachments/files/22875173/Acta.de.Reunion.-.Semana.1.pdf)
+### Semana 2
