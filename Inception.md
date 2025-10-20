@@ -13,6 +13,13 @@
 | HU07 - Crear un álbum                                      | 8 puntos             | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Consumir endpoint API para listar canciones. <br> 4. Agregar validaciones a campos del formulario. <br> 5. Consumir endpoint API para crear álbum. <br> 6. Agregar funcionalidad botón "Atrás" y "Guardar" para redireccionar a pantalla "Vinilos". | SP3   |
 | HU08 - Asociar tracks con un álbum                         | 5 puntos             | 1. Maquetación de pantalla. <br> 2. Agregar colores y estilos a pantalla. <br> 3. Agregar funcionalidad botón "Atrás" y "Guardar" para redireccionar a pantalla "Crear álbum". <br>  4. Generar pantalla "Coleccionista" para punto de arranque de rol "Coleccionista". <br> 5. Generar pantalla "Principal" para punto de arranque de app.                                                                                                                                                        | SP3   |
 
+## Sprint Backlog
+
+[GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
+
+- [Sprint 1](Sprint-1)
+- [Sprint 2](Sprint-2)
+- [Sprint 3](Sprint-3)
 
 ## Wireframe
 
