@@ -14,7 +14,12 @@
 
 ## Wireframe
 
-[Prototipo de navegación APP Vinilos - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97944757)
+* [Prototipo de navegación - Rol Visitante - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985934)
+* [Prototipo de navegación - Rol Coleccionista - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985946)
+
+## Mockups
+
+[Navegación APP Vinilos - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985921)
 
 ## Franja de reunión
 ⚠️ **Obligatorio:**  
