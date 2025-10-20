@@ -6,12 +6,12 @@ Periodo: 2025-15
 
 Integrantes
 
-| Nombre                              | Correo Electrónico           |
-| ----------------------------------- | ---------------------------- |
-| Leonel Alexander Parrales Machuca   | l.parrales@uniandes.edu.co   |
-| Danny Zamorano Vallejo              | d.zamorano@uniandes.edu.co   |
-| Cristhian Sneider Contreras Barrera | c.contrerasb@uniandes.edu.co |
-| Maycol Steven Avendaño Niño         | m.avendanon@uniandes.edu.co  |
+| Nombre                              | Email Uniandes               | Usuario GitHub    |
+| ----------------------------------- | ---------------------------- | ----------------- |
+| Leonel Alexander Parrales Machuca   | l.parrales@uniandes.edu.co   | leonelparrales22  |
+| Maycol Steven Avendaño Niño         | m.avendanon@uniandes.edu.co  | maycolan          |
+| Cristhian Sneider Contreras Barrera | c.contrerasb@uniandes.edu.co | criscont17        |
+| Danny Zamorano Vallejo              | d.zmorano@uniandes.edu.co    | dzamoranouniandes |
 
 ## Contrato Equipo
 
