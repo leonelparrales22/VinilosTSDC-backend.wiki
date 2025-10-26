@@ -30,7 +30,7 @@ Integrantes
 - [Wireframes Navegación - App Vinilos TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985921)
 
 ### Semana 3
-
+- [Acta de Reunión - Semana 3.pdf](https://github.com/user-attachments/files/23153659/Acta.de.Reunion.-.Semana.3.pdf)
 - [Retrospectiva Inception](RetrospectivaInception)
 - [Diseño App Móvil](DisenoApp)
 
