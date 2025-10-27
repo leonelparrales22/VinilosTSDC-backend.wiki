@@ -13,7 +13,7 @@
 
 - [Acta de Reunión S3](https://github.com/user-attachments/files/23153659/Acta.de.Reunion.-.Semana.3.pdf)
 - [Retrospectiva Inception](RetrospectivaInception)
-- [Diseño App Móvil](DisenoApp)
+- [Diseño Arquitectura](DisenoArquitectura)
 
 ## Sprint Backlog
 
