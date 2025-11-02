@@ -45,13 +45,13 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 ## 2. Contexto de la Estrategia de Pruebas
 
 ### 2.1. Objetivos
-- Garantizar la confiabilidad funcional del sistema “Vinilos”, validando que todas las funcionalidades principales operen conforme a los requerimientos establecidos antes del cierre del ciclo de pruebas (30 de noviembre de 2025), para ofrecer una experiencia estable y sin fallos críticos al usuario final.
-- Asegurar la integridad y coherencia de la información gestionada por la aplicación, verificando que los datos de álbumes, artistas y coleccionistas se mantengan correctos y consistentes a lo largo de las operaciones realizadas por los usuarios.
-- Confirmar que la aplicación brinde una experiencia de usuario coherente y satisfactoria, priorizando la facilidad de navegación, la presentación clara de la información y la interacción intuitiva en dispositivos móviles.
-- Minimizar el riesgo de incidentes en producción, identificando y comunicando oportunamente desviaciones de calidad que puedan afectar la funcionalidad o el rendimiento, contribuyendo a un lanzamiento confiable y sin reprocesos.
-- Mantener la alineación entre la calidad técnica del producto y los objetivos del negocio, garantizando que los resultados de validación respalden las expectativas del cliente y fortalezcan la confianza en la solución entregada.
-- Proveer visibilidad continua y trazable del estado de calidad, mediante indicadores de avance, cumplimiento de requerimientos y estabilidad funcional, para apoyar la toma de decisiones informadas por parte de todos los stakeholders.
-- Promover la colaboración y mejora continua entre QA, desarrollo y dirección de producto, reduciendo progresivamente el tiempo de resolución de defectos y fortaleciendo la eficiencia del proceso de validación a lo largo del proyecto.
+- 1. Garantizar la confiabilidad funcional del sistema “Vinilos”, validando que todas las funcionalidades principales operen conforme a los requerimientos establecidos antes del cierre del ciclo de pruebas (30 de noviembre de 2025), para ofrecer una experiencia estable y sin fallos críticos al usuario final.
+- 2. Asegurar la integridad y coherencia de la información gestionada por la aplicación, verificando que los datos de álbumes, artistas y coleccionistas se mantengan correctos y consistentes a lo largo de las operaciones realizadas por los usuarios.
+- 3. Confirmar que la aplicación brinde una experiencia de usuario coherente y satisfactoria, priorizando la facilidad de navegación, la presentación clara de la información y la interacción intuitiva en dispositivos móviles.
+- 4. Minimizar el riesgo de incidentes en producción, identificando y comunicando oportunamente desviaciones de calidad que puedan afectar la funcionalidad o el rendimiento, contribuyendo a un lanzamiento confiable y sin reprocesos.
+- 5. Mantener la alineación entre la calidad técnica del producto y los objetivos del negocio, garantizando que los resultados de validación respalden las expectativas del cliente y fortalezcan la confianza en la solución entregada.
+- 6. Proveer visibilidad continua y trazable del estado de calidad, mediante indicadores de avance, cumplimiento de requerimientos y estabilidad funcional, para apoyar la toma de decisiones informadas por parte de todos los stakeholders.
+- 7. Promover la colaboración y mejora continua entre QA, desarrollo y dirección de producto, reduciendo progresivamente el tiempo de resolución de defectos y fortaleciendo la eficiencia del proceso de validación a lo largo del proyecto.
 
 ### 2.2. Duración de la Iteración de Pruebas
 **Duración:** Periodo de 6 semanas, dividido en 3 iteraciones.  
