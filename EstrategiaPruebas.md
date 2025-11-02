@@ -31,7 +31,7 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 <img width="1281" height="1081" alt="MISW4203 Equipo 2 - Diagrama de Componentes Sprint 1 drawio" src="https://github.com/user-attachments/assets/a27904ed-c5d7-4092-881b-ce1121e935ee" />
 
 ### 1.6. Diagrama de Contexto
-*(Incluir imagen o enlace al diagrama aquí)*
+<img width="1481" height="802" alt="MISW4203 Equipo 2 - Diagrama de Contexto Sprint 1 drawio" src="https://github.com/user-attachments/assets/cc7e6fdc-a7f4-4748-891c-3f6c7b1334d4" />
 
 ### 1.7. Modelo de Datos
 *(Incluir imagen o enlace al modelo de datos aquí)*
