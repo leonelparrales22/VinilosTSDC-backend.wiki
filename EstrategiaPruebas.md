@@ -28,3 +28,64 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 - Asociar tracks con un álbum: Facilita la adición de canciones o pistas a un álbum existente para mantener actualizada su información.
 
 ### 1.5. Diagrama de Arquitectura (componentes)
+*(Incluir imagen o enlace al diagrama aquí)*
+
+### 1.6. Diagrama de Contexto
+*(Incluir imagen o enlace al diagrama aquí)*
+
+### 1.7. Modelo de Datos
+*(Incluir imagen o enlace al modelo de datos aquí)*
+
+### 1.8. Modelo de GUI
+*(Incluir imagen o enlace al aqui)*
+
+
+---
+
+## 2. Contexto de la Estrategia de Pruebas
+
+### 2.1. Objetivos
+- Garantizar la confiabilidad funcional del sistema “Vinilos”, validando que todas las funcionalidades principales operen conforme a los requerimientos establecidos antes del cierre del ciclo de pruebas (30 de noviembre de 2025), para ofrecer una experiencia estable y sin fallos críticos al usuario final.
+- Asegurar la integridad y coherencia de la información gestionada por la aplicación, verificando que los datos de álbumes, artistas y coleccionistas se mantengan correctos y consistentes a lo largo de las operaciones realizadas por los usuarios.
+- Confirmar que la aplicación brinde una experiencia de usuario coherente y satisfactoria, priorizando la facilidad de navegación, la presentación clara de la información y la interacción intuitiva en dispositivos móviles.
+- Minimizar el riesgo de incidentes en producción, identificando y comunicando oportunamente desviaciones de calidad que puedan afectar la funcionalidad o el rendimiento, contribuyendo a un lanzamiento confiable y sin reprocesos.
+- Mantener la alineación entre la calidad técnica del producto y los objetivos del negocio, garantizando que los resultados de validación respalden las expectativas del cliente y fortalezcan la confianza en la solución entregada.
+- Proveer visibilidad continua y trazable del estado de calidad, mediante indicadores de avance, cumplimiento de requerimientos y estabilidad funcional, para apoyar la toma de decisiones informadas por parte de todos los stakeholders.
+- Promover la colaboración y mejora continua entre QA, desarrollo y dirección de producto, reduciendo progresivamente el tiempo de resolución de defectos y fortaleciendo la eficiencia del proceso de validación a lo largo del proyecto.
+
+### 2.2. Duración de la Iteración de Pruebas
+**Duración:** Periodo de 6 semanas, dividido en 3 iteraciones.  
+Cada iteración tiene una duración de 10 días hábiles.  
+Cada empleado de la división trabaja 8 horas/día de manera que se completen un total de 80 horas de trabajo por iteración.  
+
+- **Fecha de inicio:** 20 de octubre de 2025  
+- **Fecha de finalización:** 30 de noviembre de 2025  
+
+| Duración total | Iteraciones | Duración por iteración | Horas por iteración | Inicio | Finalización |
+|-----------------|--------------|------------------------|---------------------|---------|---------------|
+| 6 semanas | 3 | 10 días hábiles | 80 horas | 20 oct 2025 | 30 nov 2025 |
+
+---
+
+### 2.3. Presupuesto de Pruebas
+
+#### 2.3.1. Recursos Humanos
+**Automatizadores Junior (4)**  
+- **Cargo:** Ingeniero de Automatización (Junior)  
+- **Perfil:** Profesional junior en automatización de pruebas, con conocimientos básicos en herramientas como Espresso, UIAutomator, Monkeyrunner, Kraken Mobile, Perfecto, Application Exerciser Monkey, Test Lab, Droidbot, RIP, ITDroid o Appium, y familiaridad con lenguajes de programación como Kotlin o Java.  
+  Buscamos personas proactivas, analíticas, con buenas habilidades de comunicación y trabajo en equipo, y con gran motivación para aprender y crecer en el área de aseguramiento de la calidad del software.  
+- **Razón del cargo:** Este rol es clave para diseñar, implementar y ejecutar pruebas automatizadas que permitan detectar y reportar defectos en la aplicación, asegurando la calidad y el correcto funcionamiento del software.
+
+**Cálculo de costos:**  
+Según el empleo, el salario promedio de un automatizador QA junior en Colombia es de aproximadamente 4 millones de pesos colombianos al mes.  
+Al convertir esto a dólares estadounidenses utilizando una tasa de cambio de 1 COP = 0.00025 USD, obtenemos un salario mensual promedio de **1,038.60 USD**.  
+Considerando 180 horas laborables mensuales, el costo por hora sería de **5.77 USD**.
+
+| Cargo | Cantidad | Salario mensual (USD) | Costo por hora (USD) |
+|--------|-----------|----------------------|----------------------|
+| Ingeniero de Automatización (Junior) | 4 | 1,038.60 | 5.77 |
+
+---
+
+
+
