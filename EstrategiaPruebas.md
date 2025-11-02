@@ -27,7 +27,7 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 - Crear un álbum: Permite a los coleccionistas agregar nuevos álbumes al catálogo general, contribuyendo al crecimiento de la base musical del sistema.
 - Asociar tracks con un álbum: Facilita la adición de canciones o pistas a un álbum existente para mantener actualizada su información.
 
-### 1.5. Diagrama de Arquitectura (componentes)
+### 1.5. Diagrama de Arquitectura
 *(Incluir imagen o enlace al diagrama aquí)*
 
 ### 1.6. Diagrama de Contexto
