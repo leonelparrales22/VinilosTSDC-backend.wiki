@@ -18,7 +18,9 @@
 ### Semana 4
 
 - [Acta de Reunión S4]()
+- [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
+- [Reporte Pruebas Sprint 1](ReportePruebasSprint1)
 
 ## Sprint Backlog
 
