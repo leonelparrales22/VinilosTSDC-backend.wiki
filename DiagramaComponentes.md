@@ -1,10 +1,10 @@
 # Diagramas de Componentes
 
-# Iteración 1
+# Sprint 1
 
-Diagrama de componentes para la iteración 1: arquitectura de alto nivel que especifica tanto los componentes de la aplicación móvíl `VinilosTSDCMobileApp` como los componentes del backend `VinilosTSDCBackend`.
+Diagrama de componentes para el Sprint 1: arquitectura de alto nivel que especifica tanto los componentes de la aplicación móvíl `VinilosTSDCMobileApp` como los componentes del backend `VinilosTSDCBackend`.
 
-<img width="1281" height="1081" alt="MISW4203 Equipo 2 - Diagrama de Componentes Iter 1 drawio" src="https://github.com/user-attachments/assets/bfe2b633-ff77-4dcb-bc22-d11b3ff115fb" />
+<img width="1281" height="1081" alt="MISW4203 Equipo 2 - Diagrama de Componentes Sprint 1 drawio" src="https://github.com/user-attachments/assets/a27904ed-c5d7-4092-881b-ce1121e935ee" />
 
 Observaciones:
 - La aplicación móvil sigue el patrón de arquitectura MVVM con 3 capas: vista, vista-modelo y modelo.
