@@ -85,15 +85,13 @@ Considerando 180 horas laborables mensuales, el costo por hora sería de **5.77 
 
 Referencia: https://www.elempleo.com/co/ofertas-trabajo/qa-automatizador-1886583210
 
-●Cantidad de perfiles: 4 automatizadores junior
-
-●Carga horaria: 80 horas por iteración durante 3 iteraciones
-
-●Costo por hora: $5.77 USD
-
-●Total de horas trabajadas: 4 perfiles × 80 horas/iteración × 3 iteración = 960 horas
-
-●Presupuesto total estimado: 960 horas × $5.77 USD/hora = $5,539.20 USD
+| Concepto | Detalle | Cálculo | Resultado |
+|-----------|----------|----------|------------|
+| **Cantidad de perfiles** | 4 Automatizadores Junior | — | 4 |
+| **Carga horaria** | 80 horas por iteración × 3 iteraciones | 80 × 3 | 240 horas por perfil |
+| **Costo por hora** | — | — | $5.77 USD |
+| **Total de horas trabajadas** | 4 perfiles × 240 horas | 4 × 240 | **960 horas** |
+| **Presupuesto total estimado** | 960 horas × $5.77 USD/hora | 960 × 5.77 | **$5,539.20 USD** |
 
 #### 2.3.2. Recursos Computacionales
 
