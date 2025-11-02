@@ -40,7 +40,7 @@ Integrantes
 - [Acta de Reunión - Semana 4.pdf]()
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
-- [Reporte Pruebas Sprint 1](ReportePruebasSprint1)
+- [Invetario Pruebas Sprint 1](InventarioPruebasSprint1)
 
 ## Sprint Backlog
 
