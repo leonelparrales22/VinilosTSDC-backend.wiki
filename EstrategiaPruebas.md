@@ -95,7 +95,68 @@ Referencia: https://www.elempleo.com/co/ofertas-trabajo/qa-automatizador-1886583
 
 ●Presupuesto total estimado: 960 horas × $5.77 USD/hora = $5,539.20 USD
 
+#### 2.3.2. Recursos Computacionales
 
+Para el diseño e implementación de las pruebas en **Vinilos**, se requieren los siguientes recursos computacionales:
+
+- **Recurso:** Computador portátil  
+- **Cantidad:** 4  
+- **Horas semanales:** 24 horas/día × 5 días = 120 horas semanales  
+- **Semanas de uso:** 6 semanas  
+- **Justificación:** Diseño, implementación y ejecución de pruebas con técnicas automatizadas.  
+- **Costo del computador:** Para determinar el costo del computador, se tomó como referencia el precio de una laptop disponible en *Mercado Libre Colombia*, asegurando una estimación realista y actualizada.
+
+**Referencia:**  
+[Mercado Libre - Portátil HP 14-DQ5039LA Intel Core i5, 8GB RAM, 512GB SSD](https://www.mercadolibre.com.co/potatil-14-dq5039la-14-color-plateado-8gb-de-ram-512gb-ssd-intel-core-i5/p/MCO48595326?pdp_filters=item_id:MCO1579361369#is_advertising=true&searchVariation=MCO48595326&backend_model=search-backend&position=2&search_layout=stack&type=pad&tracking_id=02255445-5ebf-410f-88c6-20e7d2740924&ad_domain=VQCATCORE_LST&ad_position=2&ad_click_id=ZGNmNjc5MDQtZWYyYS00M2JlLWIwNmEtYTkwNzJlNTQ0MWJm)
+
+**Capacidades técnicas del equipo:**
+- Procesador: Intel Core i5-1235U  
+- Disco SSD: 512 GB  
+- Memoria RAM: 8 GB  
+- Conectividad: WiFi y Bluetooth  
+
+**Presupuesto total de recursos computacionales:**
+
+| Concepto | Cantidad | Costo unitario (USD) | Total (USD) |
+|-----------|-----------|----------------------|--------------|
+| Computadores portátiles | 4 | 414.14 | 1,656.56 |
+
+> **Total presupuesto recursos computacionales:** 1,656.56 USD
+
+---
+
+#### 2.3.3. Recursos Económicos para la Contratación de Servicios/Personal
+
+Los recursos humanos y computacionales tienen un costo total combinado de:
+
+| Concepto | Monto (USD) |
+|-----------|-------------|
+| Recursos humanos | 5,539.20 |
+| Recursos computacionales | 1,656.56 |
+| **Total** | **7,195.76** |
+
+> **Total general estimado:** 7,195.76 USD
+
+---
+
+## 2.4. TNT (Técnicas, Niveles y Tipos) de Pruebas
+
+| Nivel | Tipo | Técnica | Objetivo |
+|--------|------|----------|-----------|
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. 1, Obj. 4, Obj. 6 |
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | Manual | Obj. 1, Obj. 3, Obj. 5, Obj. 7 |
+
+---
+
+## 2.5. Distribución de Esfuerzo
+
+La distribución de esfuerzo durante esta etapa de pruebas se ajusta al patrón del **cono de helado**, ya que la mayor parte del esfuerzo se concentra en las **pruebas de sistema funcionales GUI**, tanto manuales como automatizadas, cubriendo los objetivos definidos.
+
+Las **pruebas unitarias** y de **integración** reciben un esfuerzo nulo, priorizando la validación de la funcionalidad completa y la detección de defectos críticos a nivel de sistema.
+
+Esta estrategia garantiza un equilibrio entre **eficiencia y cobertura funcional**, alineándose con los objetivos del proyecto y evitando los riesgos asociados a concentrar demasiado esfuerzo en pruebas de bajo nivel.
+
+---
 
 
 
