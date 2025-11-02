@@ -144,7 +144,7 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 
 | Nivel | Tipo | Técnica | Objetivo |
 |--------|------|----------|-----------|
-| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. 1, 2, 3, 4, 5, 6, 7 |
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. i, ii, iii, iv, v, vi, vii |
 
 ---
 
