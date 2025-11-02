@@ -9,13 +9,13 @@
 
 Las pruebas E2E de app móvil se ejecutaron en entorno local utilizando el Emulador de Android Studio con la siguiente configuración:
 
-- Windows 11
+- Windows 11 - macOS Sequoia 15.7
 - Android Studio 2025.x
-- Device Emulator Android API 36.0
+- Device Emulator Android API 36.0 - Dispositivo físico Xiaomi Mi 9T
 
 Para el backend se utilizó el repositorio [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils) sin modificaciones. El backend se levanta mediante docker-compose con el comando `docker-compose -f docker.compose.yml up`. La configuración del ambiente para el backend es la siguiente:
 
-- Windows 11
+- Windows 11 - macOS Sequoia 15.7
 - Docker Engine 28.x
 
 ## Escenarios de Prueba
