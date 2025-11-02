@@ -82,6 +82,7 @@ Al convertir esto a dólares estadounidenses utilizando una tasa de cambio de 1 
 Considerando 180 horas laborables mensuales, el costo por hora sería de **5.77 USD**.
 
 <img width="848" height="404" alt="image" src="https://github.com/user-attachments/assets/16099304-210b-444e-b533-981365afa045" />
+
 Referencia: https://www.elempleo.com/co/ofertas-trabajo/qa-automatizador-1886583210
 
 ●Cantidad de perfiles: 4 automatizadores junior
