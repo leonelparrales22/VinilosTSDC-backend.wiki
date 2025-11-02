@@ -4,7 +4,7 @@
 
 Diagrama de modelo de datos para la iteración 1: contiene la entidades de datos y sus asociaciones que maneja la aplicación móvil `VinilosTSDCApp` y el backend `VinilosTSDCBackend`.
 
-<img width="1362" height="761" alt="MISW4203 Equipo 2 - Diagramas Modelo Datos v1 0 drawio" src="https://github.com/user-attachments/assets/2ee95740-eae4-4660-a1c5-83051a2cfd11" />
+<img width="1601" height="761" alt="MISW4203 Equipo 2 - Diagrama de Modelo Datos Iter 1 drawio" src="https://github.com/user-attachments/assets/a5b2c424-b9fd-4517-86d1-2bd02c17e955" />
 
 Entidades principales
 
@@ -14,4 +14,4 @@ Entidades principales
 | `Track` | Canción que hace parte de un album. |
 | `Collector` | Usuario que colecciona y registra albumes en el sistema, también modifica el listado de canciones de los albumes. |
 | `Comment` | Comentario realizado por un coleccionista sobre la calidad de un album calificando con un puntaje. |
-| `Performer` | Autor de los albumes. |
+| `Performer` | Autor de los albumes, puede ser un solista (musician) o una banda (band). |
