@@ -20,7 +20,7 @@
 - [Acta de Reunión S4]()
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
-- [Reporte Pruebas Sprint 1](ReportePruebasSprint1)
+- [Inventario Pruebas Sprint 1](InventarioPruebasSprint1)
 
 ## Sprint Backlog
 
