@@ -81,11 +81,18 @@ Según el empleo, el salario promedio de un automatizador QA junior en Colombia 
 Al convertir esto a dólares estadounidenses utilizando una tasa de cambio de 1 COP = 0.00025 USD, obtenemos un salario mensual promedio de **1,038.60 USD**.  
 Considerando 180 horas laborables mensuales, el costo por hora sería de **5.77 USD**.
 
-| Cargo | Cantidad | Salario mensual (USD) | Costo por hora (USD) |
-|--------|-----------|----------------------|----------------------|
-| Ingeniero de Automatización (Junior) | 4 | 1,038.60 | 5.77 |
+<img width="848" height="404" alt="image" src="https://github.com/user-attachments/assets/16099304-210b-444e-b533-981365afa045" />
+Referencia: https://www.elempleo.com/co/ofertas-trabajo/qa-automatizador-1886583210
 
----
+Presupuesto Total para Recurso Humano: Automatizadores Junior
+
+●Cantidad de perfiles: 4 automatizadores junior
+●Carga horaria: 80 horas por iteración durante 3 iteraciones
+●Costo por hora: $5.77 USD
+●Total de horas trabajadas: 4 perfiles × 80 horas/iteración × 3 iteración = 960 horas
+●Presupuesto total estimado: 960 horas × $5.77 USD/hora = $5,539.20 USD
+
+
 
 
 
