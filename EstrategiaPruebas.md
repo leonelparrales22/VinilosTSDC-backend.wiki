@@ -97,7 +97,7 @@ Referencia: https://www.elempleo.com/co/ofertas-trabajo/qa-automatizador-1886583
 
 #### 2.3.2. Recursos Computacionales
 
-Para el diseño e implementación de las pruebas en **Vinilos**, se requieren los siguientes recursos computacionales:
+Para el diseño, implementación y ejecución de las pruebas en **Vinilos Mobile**, se requieren los siguientes recursos computacionales:
 
 - **Recurso:** Computador portátil  
 - **Cantidad:** 4  
@@ -106,8 +106,9 @@ Para el diseño e implementación de las pruebas en **Vinilos**, se requieren lo
 - **Justificación:** Diseño, implementación y ejecución de pruebas con técnicas automatizadas.  
 - **Costo del computador:** Para determinar el costo del computador, se tomó como referencia el precio de una laptop disponible en *Mercado Libre Colombia*, asegurando una estimación realista y actualizada.
 
-**Referencia:**  
-[Mercado Libre - Portátil HP 14-DQ5039LA Intel Core i5, 8GB RAM, 512GB SSD](https://www.mercadolibre.com.co/potatil-14-dq5039la-14-color-plateado-8gb-de-ram-512gb-ssd-intel-core-i5/p/MCO48595326?pdp_filters=item_id:MCO1579361369#is_advertising=true&searchVariation=MCO48595326&backend_model=search-backend&position=2&search_layout=stack&type=pad&tracking_id=02255445-5ebf-410f-88c6-20e7d2740924&ad_domain=VQCATCORE_LST&ad_position=2&ad_click_id=ZGNmNjc5MDQtZWYyYS00M2JlLWIwNmEtYTkwNzJlNTQ0MWJm)
+<img width="1050" height="706" alt="image" src="https://github.com/user-attachments/assets/d2db3eac-1e81-424b-899e-c4768e89f830" />
+
+**Referencia:**  https://www.mercadolibre.com.co/potatil-14-dq5039la-14-color-plateado-8gb-de-ram-512gb-ssd-intel-core-i5/p/MCO48595326?pdp_filters=item_id:MCO1579361369#is_advertising=true&searchVariation=MCO48595326&backend_model=search-backend&position=2&search_layout=stack&type=pad&tracking_id=02255445-5ebf-410f-88c6-20e7d2740924&ad_domain=VQCATCORE_LST&ad_position=2&ad_click_id=ZGNmNjc5MDQtZWYyYS00M2JlLWIwNmEtYTkwNzJlNTQ0MWJm
 
 **Capacidades técnicas del equipo:**
 - Procesador: Intel Core i5-1235U  
@@ -143,14 +144,13 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 
 | Nivel | Tipo | Técnica | Objetivo |
 |--------|------|----------|-----------|
-| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. 1, Obj. 4, Obj. 6 |
-| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | Manual | Obj. 1, Obj. 3, Obj. 5, Obj. 7 |
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. 1, 2, 3, 4, 5, 6, 7 |
 
 ---
 
 ## 2.5. Distribución de Esfuerzo
 
-La distribución de esfuerzo durante esta etapa de pruebas se ajusta al patrón del **cono de helado**, ya que la mayor parte del esfuerzo se concentra en las **pruebas de sistema funcionales GUI**, tanto manuales como automatizadas, cubriendo los objetivos definidos.
+La distribución de esfuerzo durante esta etapa de pruebas se ajusta al patrón del **cono de helado**, ya que la mayor parte del esfuerzo se concentra en las **pruebas de sistema funcionales GUI**, con tecnicas automatizadas, cubriendo los objetivos definidos.
 
 Las **pruebas unitarias** y de **integración** reciben un esfuerzo nulo, priorizando la validación de la funcionalidad completa y la detección de defectos críticos a nivel de sistema.
 
