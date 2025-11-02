@@ -22,8 +22,6 @@ Para el backend se utilizó el repositorio [BackVynils](https://github.com/TheSo
 
 ### Funcionalidad HU01
 
----
-
 Los siguientes son los escenarios de prueba E2E implementados con la API de Jetpack Compose Test para la [HU01](https://github.com/users/leonelparrales22/projects/2/views/1?filterQuery=HU01&pane=issue&itemId=132420500&issue=leonelparrales22%7CVinilosTSDC-backend%7C1) trabajada en el [Sprint 1](https://github.com/leonelparrales22/VinilosTSDC-backend/wiki/Sprint-1).
 
 | ID | Descripción | Funcionalidad Asociada | Archivo de Pruebas |
