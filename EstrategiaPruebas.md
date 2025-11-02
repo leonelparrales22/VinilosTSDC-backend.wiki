@@ -37,7 +37,7 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 <img width="1601" height="761" alt="MISW4203 Equipo 2 - Diagrama de Modelo Datos Sprint 1 drawio" src="https://github.com/user-attachments/assets/c5702ca0-cf3d-4f55-a8f9-0c18437e209c" />
 
 ### 1.8. Modelo de GUI
-*(Incluir imagen o enlace al aqui)*
+[Navegación APP Vinilos - TSDC](https://marvelapp.com/prototype/34jd985g/screen/97985921)
 
 
 ---
