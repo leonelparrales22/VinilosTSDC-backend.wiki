@@ -52,7 +52,7 @@ Los siguientes son los escenarios de prueba E2E implementados con la API de Jetp
 
 **Evidencias de ejecución**
 
-- [Video ejecución tests cases HU02](https://drive.google.com/file/d/1f1hfPrFAsb_Bmd0yF5CL5dYHUrDiCV-3/view?usp=sharing)
-- [Screenshots ejecución test cases H02](https://drive.google.com/file/d/11n4fcRrDN5IhI4Ie-RyTHd8jZxGXK-aq/view?usp=sharing)
+- [Video ejecución tests cases HU02](https://drive.google.com/file/d/1-VEsRMq2xFYsTN-Ejm6v5hpx2LEh-Lq3/view?usp=drive_link)
+- [Screenshots ejecución test cases H02](https://drive.google.com/file/d/10vYJS9NBFBvxSla_D3nyhJ55MfDxzlWh/view?usp=drive_link)
 
 <img width="914" height="250" alt="Captura de pantalla 2025-11-02 a la(s) 6 39 51 p m" src="https://github.com/user-attachments/assets/d3911772-1464-428e-be13-3739d235c4a5" />
