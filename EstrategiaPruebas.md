@@ -148,13 +148,15 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 
 ## 2.5. Distribución de Esfuerzo
 
-La distribución de esfuerzo durante esta etapa de pruebas se ajusta al patrón del **cono de helado**, ya que la mayor parte del esfuerzo se concentra en las **pruebas de sistema funcionales GUI**, con tecnicas automatizadas, cubriendo los objetivos definidos.
+La distribución de esfuerzo durante esta etapa de pruebas se concentra en las **pruebas de sistema funcionales GUI**, con tecnicas automatizadas, cubriendo los objetivos definidos.
 
 Las **pruebas unitarias** y de **integración** reciben un esfuerzo nulo, priorizando la validación de la funcionalidad completa y la detección de defectos críticos a nivel de sistema.
 
 Esta estrategia garantiza un equilibrio entre **eficiencia y cobertura funcional**, alineándose con los objetivos del proyecto y evitando los riesgos asociados a concentrar demasiado esfuerzo en pruebas de bajo nivel.
 
 **Diagrama de Gangt**:
+Recomendamos descargar el archivo y abrirlo con excel local.
+
 https://docs.google.com/spreadsheets/d/1K1OiLmHGhGInqG5KE0XoLYY-Al6OwMR7/edit?usp=drive_link&ouid=101826906750947404541&rtpof=true&sd=true
 ---
 
