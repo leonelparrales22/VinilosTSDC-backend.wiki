@@ -154,6 +154,8 @@ Las **pruebas unitarias** y de **integración** reciben un esfuerzo nulo, priori
 
 Esta estrategia garantiza un equilibrio entre **eficiencia y cobertura funcional**, alineándose con los objetivos del proyecto y evitando los riesgos asociados a concentrar demasiado esfuerzo en pruebas de bajo nivel.
 
+**Diagrama de Gangt**:
+https://docs.google.com/spreadsheets/d/1K1OiLmHGhGInqG5KE0XoLYY-Al6OwMR7/edit?usp=drive_link&ouid=101826906750947404541&rtpof=true&sd=true
 ---
 
 
