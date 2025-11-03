@@ -154,7 +154,7 @@ Las **pruebas unitarias** y de **integración** reciben un esfuerzo nulo, priori
 
 Esta estrategia garantiza un equilibrio entre **eficiencia y cobertura funcional**, alineándose con los objetivos del proyecto y evitando los riesgos asociados a concentrar demasiado esfuerzo en pruebas de bajo nivel.
 
-## Diagrama de Gantt
+### Diagrama de Gantt
 
 Se recomienda **descargar el archivo y abrirlo en Excel** para visualizar correctamente la planificación de las iteraciones, actividades y distribución de esfuerzo.
 
