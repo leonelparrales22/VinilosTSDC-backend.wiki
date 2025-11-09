@@ -44,10 +44,7 @@ Integrantes
 
 ### Semana 5
 
-- [Acta de reunión - Semana 5.pdf](https://github.com/user-attachments/files/23293978/Acta.de.reunion.-.Semana.4.pdf)
-- [Estrategía de Pruebas](EstrategiaPruebas)
-- [Diseño Arquitectura](DisenoArquitectura)
-- [Invetario Pruebas Sprint 1](InventarioPruebasSprint1)
+- [Acta de reunión - Semana 5.pdf](https://github.com/user-attachments/files/23442904/Acta.de.reunion.-.Semana.5.pdf)
 
 ## Sprint Backlog
 
