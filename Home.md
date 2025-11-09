@@ -42,6 +42,13 @@ Integrantes
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Invetario Pruebas Sprint 1](InventarioPruebasSprint1)
 
+### Semana 5
+
+- [Acta de reunión - Semana 5.pdf](https://github.com/user-attachments/files/23293978/Acta.de.reunion.-.Semana.4.pdf)
+- [Estrategía de Pruebas](EstrategiaPruebas)
+- [Diseño Arquitectura](DisenoArquitectura)
+- [Invetario Pruebas Sprint 1](InventarioPruebasSprint1)
+
 ## Sprint Backlog
 
 [GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
