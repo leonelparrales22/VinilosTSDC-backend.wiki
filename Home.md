@@ -40,7 +40,7 @@ Integrantes
 - [Acta de reunión - Semana 4.pdf](https://github.com/user-attachments/files/23293978/Acta.de.reunion.-.Semana.4.pdf)
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
-- [Invetario Pruebas Sprint 1](InventarioPruebasSprint1)
+- [Inventario Pruebas Sprint 1](InventarioPruebasSprint1)
 
 ### Semana 5
 
