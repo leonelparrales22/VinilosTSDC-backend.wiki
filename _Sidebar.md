@@ -17,10 +17,15 @@
 
 ### Semana 4
 
-- [Acta de Reunión S4]()
+- [Acta de Reunión S4](https://github.com/user-attachments/files/23293978/Acta.de.reunion.-.Semana.4.pdf)
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 1](InventarioPruebasSprint1)
+
+### Semana 5
+
+- [Acta de Reunión S5](https://github.com/user-attachments/files/23442904/Acta.de.reunion.-.Semana.5.pdf)
+- [Retrospectiva Sprint 1](RetrospectivaSprint1)
 
 ## Sprint Backlog
 
