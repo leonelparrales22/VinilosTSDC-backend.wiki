@@ -26,6 +26,7 @@
 
 - [Acta de Reunión S5](https://github.com/user-attachments/files/23442904/Acta.de.reunion.-.Semana.5.pdf)
 - [Retrospectiva Sprint 1](RetrospectivaSprint1)
+- [Diseño Arquitectura](DisenoArquitectura)
 
 ## Sprint Backlog
 
