@@ -34,7 +34,6 @@ Integrantes
 - [Acta de Reunión - Semana 3.pdf](https://github.com/user-attachments/files/23153659/Acta.de.Reunion.-.Semana.3.pdf)
 - [Retrospectiva Inception](RetrospectivaInception)
 - [Diseño Arquitectura](DisenoArquitectura)
-  - [Ir a diagramas Sprint 1](DiagramaClases#sprint-1)
 
 ### Semana 4
 
