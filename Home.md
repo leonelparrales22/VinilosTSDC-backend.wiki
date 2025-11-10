@@ -34,12 +34,14 @@ Integrantes
 - [Acta de Reunión - Semana 3.pdf](https://github.com/user-attachments/files/23153659/Acta.de.Reunion.-.Semana.3.pdf)
 - [Retrospectiva Inception](RetrospectivaInception)
 - [Diseño Arquitectura](DisenoArquitectura)
+  - [Ir a diagramas Sprint 1](DiagramaClases#sprint-1)
 
 ### Semana 4
 
 - [Acta de reunión - Semana 4.pdf](https://github.com/user-attachments/files/23293978/Acta.de.reunion.-.Semana.4.pdf)
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
+  - [Ir a diagramas Sprint 1](DiagramaClases#sprint-1)
 - [Inventario Pruebas Sprint 1](InventarioPruebasSprint1)
 
 ### Semana 5
@@ -47,6 +49,7 @@ Integrantes
 - [Acta de reunión - Semana 5.pdf](https://github.com/user-attachments/files/23442904/Acta.de.reunion.-.Semana.5.pdf)
 - [Retrospectiva Sprint 1](RetrospectivaSprint1)
 - [Diseño Arquitectura](DisenoArquitectura)
+  - [Ir a diagramas Sprint 2](DiagramaClases#sprint-2)
 
 ## Sprint Backlog
 
