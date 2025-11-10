@@ -1,8 +1,6 @@
 # Diagrama de Contexto
 
-## Sprint 1
-
-Diagrama de contexto para el Sprint 1:
+Diagrama de contexto de la aplicación móvil:
 
 <img width="1481" height="802" alt="MISW4203 Equipo 2 - Diagrama de Contexto Sprint 1 drawio" src="https://github.com/user-attachments/assets/cc7e6fdc-a7f4-4748-891c-3f6c7b1334d4" />
 
