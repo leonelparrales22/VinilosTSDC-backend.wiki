@@ -48,6 +48,13 @@ Integrantes
 - [Retrospectiva Sprint 1](RetrospectivaSprint1)
 - [Diseño Arquitectura](DisenoArquitectura)
 
+### Semana 6
+
+- [Acta de reunión - Semana 6.pdf]()
+- [Estrategía de Pruebas](EstrategiaPruebas)
+- [Diseño Arquitectura](DisenoArquitectura)
+- [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
+
 ## Sprint Backlog
 
 [GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
