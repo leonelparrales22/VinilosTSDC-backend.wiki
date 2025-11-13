@@ -28,6 +28,13 @@
 - [Retrospectiva Sprint 1](RetrospectivaSprint1)
 - [Diseño Arquitectura](DisenoArquitectura)
 
+### Semana 6
+
+- [Acta de Reunión S6]()
+- [Estrategía de Pruebas](EstrategiaPruebas)
+- [Diseño Arquitectura](DisenoArquitectura)
+- [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
+
 ## Sprint Backlog
 
 - [Sprint 1](Sprint-1)
