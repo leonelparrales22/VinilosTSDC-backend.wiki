@@ -50,7 +50,7 @@ Los siguientes son los escenarios de prueba E2E implementados con la API de Jetp
 
 **Evidencias de ejecución**
 
-- [Video ejecución tests cases HU05]()
-- [Screenshots ejecución test cases H05]()
+- [Video ejecución tests cases HU05](https://drive.google.com/file/d/1kYpmKnK_VHPL8wbTAGTeil1pE4MG4fv4/view?usp=sharing)
+- [Screenshots ejecución test cases H05](https://drive.google.com/file/d/1Nb6KPGEB_tiJRmQOM_ixTk6QbTnZA6M0/view?usp=sharing)
 
 \[Screenshot consola ejecución de los tests cases HU05\]
