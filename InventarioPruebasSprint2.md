@@ -37,3 +37,20 @@ Los siguientes son los escenarios de prueba E2E implementados con la API de Jetp
 - [Screenshots ejecución test cases H03]()
 
 \[Screenshot consola ejecución de los tests cases HU03\]
+
+### Funcionalidad HU05
+
+Los siguientes son los escenarios de prueba E2E implementados con la API de Jetpack Compose Test para la [HU05](https://github.com/users/leonelparrales22/projects/2/views/1?filterQuery=HU05&pane=issue&itemId=132420504&issue=leonelparrales22%7CVinilosTSDC-backend%7C5) trabajada en el [Sprint 2](https://github.com/leonelparrales22/VinilosTSDC-backend/wiki/Sprint-2).
+
+| ID | Descripción | Funcionalidad Asociada | Archivo de Pruebas |
+| -- | ----------- | ---------------------- | ------------------ |
+| HU05_TestCase1 | **Título**: Test Case 1: Listado - Al abrir la pantalla hay un listado con 2 coleccionistas.<br><br>Dado que se abre la aplicación por primera vez<br>Cuando se abre la pantalla de listado de coleccionistas<br>Se espera que el listado tenga 2 items. | HU05 | [`CollectorListScreenTest`](https://github.com/leonelparrales22/VinilosTSDC-backend/blob/feature/HU05-Tests/app/src/androidTest/java/com/example/vinilostsdc_frontend/CollectorListScreenTest.kt) |
+| HU05_TestCase2 | **Título**: Filtrar items - Buscar coleccionista de nombre "Monte".<br><br>Dado que se encuentra en la pantalla de listado de coleccionistas<br>Cuando se ingresa el término "Monte" en el campo de búsqueda<br>Se espera que el listado de coleccionistas esté vacío. | HU05 | [`CollectorListScreenTest`](https://github.com/leonelparrales22/VinilosTSDC-backend/blob/feature/HU05-Tests/app/src/androidTest/java/com/example/vinilostsdc_frontend/CollectorListScreenTest.kt) |
+| HU05_TestCase3 | **Título**: Filtrar items - Buscar coleccionista de nombre "Bellon".<br><br>Dado que se encuentra en la pantalla de listado de coleccionistas<br>Cuando se ingresa el término "Bellon" en el campo de búsqueda<br>Se espera que el listado tenga 1 item con ese término en el nombre del coleccionista. | HU05 | [`CollectorListScreenTest`](https://github.com/leonelparrales22/VinilosTSDC-backend/blob/feature/HU05-Tests/app/src/androidTest/java/com/example/vinilostsdc_frontend/CollectorListScreenTest.kt) |
+
+**Evidencias de ejecución**
+
+- [Video ejecución tests cases HU05]()
+- [Screenshots ejecución test cases H05]()
+
+\[Screenshot consola ejecución de los tests cases HU05\]
