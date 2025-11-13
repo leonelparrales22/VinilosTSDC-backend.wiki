@@ -33,10 +33,10 @@ Los siguientes son los escenarios de prueba E2E implementados con la API de Jetp
 
 **Evidencias de ejecución**
 
-- [Video ejecución tests cases HU03]()
-- [Screenshots ejecución test cases H03]()
+- [Video ejecución tests cases HU03](https://drive.google.com/file/d/1QpjGOzrG1sJ54raQLkalhbiYqZdccD5v/view?usp=sharing)
+- [Screenshots ejecución test cases H03](https://drive.google.com/file/d/1G06CxU5FyMq5fQ6nYZ2OnUvPd-8pmcc1/view?usp=sharing)
 
-\[Screenshot consola ejecución de los tests cases HU03\]
+<img width="910" height="175" alt="Consola Resultados Test Cases HU03" src="https://github.com/user-attachments/assets/9367a45d-7e59-4f42-9e03-9036957111e2" />
 
 ### Funcionalidad HU05
 
