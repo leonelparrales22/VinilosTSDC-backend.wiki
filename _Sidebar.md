@@ -34,7 +34,8 @@
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
-- [Microoptimizaciones Realizadas](Microoptimizaciones Realizadas)
+- [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
+
 ## Sprint Backlog
 
 - [Sprint 1](Sprint-1)
