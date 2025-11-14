@@ -54,6 +54,7 @@ Integrantes
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
+- [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 
 ## Sprint Backlog
 
