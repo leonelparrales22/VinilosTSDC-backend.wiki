@@ -46,33 +46,57 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 
 ### 2.1. Objetivos
 
-OBJ-01 — Validar la funcionalidad del catálogo
+OBJ-001 — Validar la consulta del catálogo de álbumes
 
-Validar que las funcionalidades de consulta del catálogo de álbumes, información detallada de un álbum, listado de artistas y listado de coleccionistas operen conforme a los requisitos funcionales establecidos durante el periodo de pruebas.
+Validar que la funcionalidad de consulta del catálogo de álbumes presente correctamente el listado completo y permita la navegación esperada, cumpliendo los criterios funcionales establecidos para el ciclo de pruebas
 
-OBJ-02 — Verificar la consistencia de datos
+OBJ-002 — Verificar la visualización detallada de un álbum
 
-Verificar que la información gestionada de álbumes, artistas, tracks y coleccionistas permanezca coherente, completa y actualizada después de ejecutar operaciones de consulta, creación y asociación.
+Verificar que la funcionalidad de información detallada de un álbum muestre de forma correcta la descripción, año, género y canciones asociadas, acorde con los requisitos definidos.
 
-OBJ-03 — Validar la creación y administración musical
+OBJ-003 — Validar la consulta del listado de artistas
 
-Validar que las funcionalidades de crear álbumes y asociar tracks funcionen según los criterios de aceptación, garantizando que los datos se registren correctamente y se reflejen en los módulos correspondientes.
+Validar que la funcionalidad de listado de artistas despliegue correctamente los registros disponibles y permita acceder a sus perfiles sin errores durante el periodo de pruebas.
 
-OBJ-04 — Verificar la experiencia de usuario en dispositivos móviles
+OBJ-004 — Verificar la visualización detallada de un artista
 
-Verificar que la navegación, tiempos de respuesta percibidos y visualización de la información en las pantallas principales cumplan con los criterios de usabilidad definidos para los dispositivos móviles seleccionados.
+Verificar que la funcionalidad de detalle de artista presente biografía, discografía y premios correctamente, siguiendo los criterios funcionales establecidos.
 
-OBJ-05 — Proveer visibilidad del estado de calidad
+OBJ-005 — Validar la consulta del listado de coleccionistas
 
-Proveer visibilidad continua del estado del ciclo de pruebas mediante reportes periódicos sobre avance de ejecución, defectos encontrados, severidad y requerimientos cubiertos para apoyar la toma de decisiones del equipo.
+Validar que la funcionalidad de listado de coleccionistas presente correctamente los perfiles disponibles y permita acceder al detalle sin fallas funcionales.
 
-OBJ-06 — Validar el desempeño básico del sistema
+OBJ-006 — Verificar la visualización detallada de un coleccionista
 
-Validar que las funcionalidades críticas (consultas, carga de álbumes, acceso a detalles y administración de colecciones) cumplan los tiempos de respuesta y parámetros de rendimiento definidos para el entorno de pruebas.
+Verificar que la funcionalidad de detalle de coleccionista despliegue correctamente gustos musicales, artistas favoritos y álbumes asociados conforme a los requisitos funcionales.
 
-OBJ-07 — Verificar la interoperabilidad con los servicios backend
+OBJ-007 — Validar la creación de álbumes
 
-Verificar que los servicios API consumidos por la aplicación móvil respondan correctamente, cumplan los contratos establecidos y soporten adecuadamente las funcionalidades durante el ciclo de validación.
+Validar que la funcionalidad de crear álbumes permita registrar nuevos álbumes correctamente y que estos se reflejen en el catálogo durante el periodo de pruebas.
+
+OBJ-008 — Verificar la asociación de tracks a un álbum
+
+Verificar que la funcionalidad de asociación de tracks permita agregar pistas correctamente y que estas se visualicen en el detalle del álbum correspondiente.
+
+OBJ-009 — Validar la experiencia de usuario en las funcionalidades core
+
+Validar que la navegación, distribución de información y fluidez visual de las funcionalidades core sea coherente, intuitiva y adecuada para dispositivos móviles.
+
+OBJ-010 — Validar la estabilidad del sistema bajo diferentes perfiles de dispositivo
+
+Validar la estabilidad de la aplicación ejecutando las funcionalidades core en múltiples perfiles de hardware emulados, identificando comportamientos divergentes entre dispositivos.
+
+OBJ-011 — Medir el desempeño de las funcionalidades core
+
+Medir el tiempo de ejecución, uso de memoria y consumo de batería en las funcionalidades core, con el fin de verificar que el desempeño se mantiene dentro de los parámetros esperados para cada HU.
+
+OBJ-012 — Identificar variaciones de rendimiento entre perfiles de hardware
+
+Identificar las diferencias de rendimiento entre dispositivos con distintas capacidades (CPU, RAM y versión de Android), analizando patrones y posibles puntos de optimización.
+
+OBJ-013 — Verificar la eficiencia de la gestión de recursos
+
+Verificar el uso eficiente de memoria, procesamiento y batería durante la ejecución de las HU, detectando posibles fugas, carga excesiva o comportamientos anómalos.
 
 ### 2.2. Duración de la Iteración de Pruebas
 **Duración:** Periodo de 6 semanas, dividido en 3 iteraciones.  
