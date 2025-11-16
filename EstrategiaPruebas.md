@@ -192,8 +192,15 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 | Sistema | No Funcionales (de desempeño)                            | Automatizadas           | OBJ-010, OBJ-011, OBJ-012, OBJ-013    
 
 ---
+## 2.5. Descripción del análisis de desempeño
 
-## 2.5. Distribución de Esfuerzo
+El análisis de rendimiento tiene como propósito evaluar el comportamiento de las funcionalidades core de la aplicación bajo diferentes condiciones de ejecución y en distintos perfiles de hardware. Este proceso permite identificar cómo la aplicación gestiona los recursos del dispositivo, cómo responde a las operaciones críticas del usuario y si existen variaciones significativas de desempeño entre equipos con capacidades diversas.
+
+Este análisis resulta especialmente relevante debido a que las funcionalidades evaluadas comprenden flujos de consulta, visualización de información y operaciones de carga de datos que son utilizados de forma frecuente por los usuarios finales. En consecuencia, su comportamiento debe ser consistente, eficiente y estable incluso en dispositivos con características de hardware menos potentes.
+
+se aplicará un proceso de perfilamiento automático que registra métricas clave —tiempo de ejecución, uso de memoria y consumo de batería— cada vez que se completa el flujo asociado a una HU. El uso de métricas reales permite establecer una línea base del desempeño de la aplicación y facilita la identificación de patrones, posibles cuellos de botella y oportunidades de optimización.
+
+## 2.6. Distribución de Esfuerzo
 
 La distribución del esfuerzo se orienta principalmente hacia las pruebas de sistema funcionales, tanto manuales como automatizadas, para garantizar la validación exhaustiva de las funcionalidades críticas de la aplicación.
 
