@@ -40,7 +40,7 @@ Los siguientes son los escenarios de prueba E2E implementados con la API de Jetp
 
 ### Funcionalidad HU04
 
-Los siguientes son los escenarios de prueba E2E implementados con la API de Jetpack Compose Test para la [HU04](https://github.com/users/leonelparrales22/projects/2/views/1?filterQuery=HU05&pane=issue&itemId=132420504&issue=leonelparrales22%7CVinilosTSDC-backend%7C5) trabajada en el [Sprint 2](https://github.com/leonelparrales22/VinilosTSDC-backend/wiki/Sprint-2).
+Los siguientes son los escenarios de prueba E2E implementados con la API de Jetpack Compose Test para la [HU04](https://github.com/users/leonelparrales22/projects/2/views/1?filterQuery=HU04&pane=issue&itemId=132420504&issue=leonelparrales22%7CVinilosTSDC-backend%7C5) trabajada en el [Sprint 2](https://github.com/leonelparrales22/VinilosTSDC-backend/wiki/Sprint-2).
 
 | ID | Descripción | Funcionalidad Asociada | Archivo de Pruebas |
 | -- | ----------- | ---------------------- | ------------------ |
