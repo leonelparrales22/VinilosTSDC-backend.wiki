@@ -207,7 +207,6 @@ Se recomienda **descargar el archivo y abrirlo en Excel** para visualizar correc
 
 [📄 Abrir Diagrama de Gantt](https://docs.google.com/spreadsheets/d/1K1OiLmHGhGInqG5KE0XoLYY-Al6OwMR7/edit?usp=drive_link&ouid=101826906750947404541&rtpof=true&sd=true)
 
-> El archivo contiene la planificación de pruebas de todas las HU, incluyendo diseño, automatización, ejecución y regresión de pruebas E2E por iteración.
 
 
 
