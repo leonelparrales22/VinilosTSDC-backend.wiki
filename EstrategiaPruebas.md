@@ -143,16 +143,18 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 | Nivel | Tipo | Técnica | Objetivo |
 |--------|------|----------|-----------|
 | Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. i, ii, iii, iv, v, vi, vii |
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | Manual| Obj. i, ii, iii, iv, v, vi, vii |
+| Sistema | No Funcionales (de desempeño) | Automatizadas| Obj. i, ii, iii, iv, v, vi, vii |
 
 ---
 
 ## 2.5. Distribución de Esfuerzo
 
-La distribución de esfuerzo durante esta etapa de pruebas se concentra en las **pruebas de sistema funcionales GUI**, con tecnicas automatizadas, cubriendo los objetivos definidos.
+La distribución del esfuerzo se orienta principalmente hacia las pruebas de sistema funcionales, tanto manuales como automatizadas, para garantizar la validación exhaustiva de las funcionalidades críticas de la aplicación.
 
-Las **pruebas unitarias** y de **integración** reciben un esfuerzo nulo, priorizando la validación de la funcionalidad completa y la detección de defectos críticos a nivel de sistema.
+Adicionalmente, se asigna un porcentaje significativo al profiling automatizado, debido a su rol en la evaluación de desempeño, uso de memoria, tiempo de respuesta y estabilidad general en distintos dispositivos.
 
-Esta estrategia garantiza un equilibrio entre **eficiencia y cobertura funcional**, alineándose con los objetivos del proyecto y evitando los riesgos asociados a concentrar demasiado esfuerzo en pruebas de bajo nivel.
+Las pruebas unitarias y de integración mantienen un esfuerzo nulo dentro de esta estrategia, ya que el foco del proyecto está en la validación end-to-end del sistema y la detección de defectos críticos finales.
 
 ### Diagrama de Gantt
 
