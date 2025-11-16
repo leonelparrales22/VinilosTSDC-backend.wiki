@@ -1,7 +1,3 @@
-# Reporte de Perfilamiento en Emuladores de Android Studio
-
----
-
 El objetivo del perfilamiento fue medir el consumo de recursos (tiempo de ejecución, uso de memoria y consumo de batería) durante las operaciones críticas de la aplicación.
 
 ### Metodología
