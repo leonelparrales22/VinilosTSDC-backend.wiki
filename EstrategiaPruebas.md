@@ -185,11 +185,11 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 
 ## 2.4. TNT (Técnicas, Niveles y Tipos) de Pruebas
 
-| Nivel | Tipo | Técnica | Objetivo |
-|--------|------|----------|-----------|
-| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | Obj. i, ii, iii, iv, v, vi, vii |
-| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | Manual| Obj. i, ii, iii, iv, v, vi, vii |
-| Sistema | No Funcionales (de desempeño) | Automatizadas| Obj. i, ii, iii, iv, v, vi, vii |
+| Nivel   | Tipo                                                     | Técnica                | Objetivo(s)                                                                                     |
+|---------|-----------------------------------------------------------|-------------------------|--------------------------------------------------------------------------------------------------|
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | OBJ-001, OBJ-002, OBJ-003, OBJ-004, OBJ-005, OBJ-006, OBJ-007, OBJ-008                          |
+| Sistema | Funcionales de caja negra mixtas (positivas y negativas) | Manual                  | OBJ-001, OBJ-002, OBJ-003, OBJ-004, OBJ-005, OBJ-006, OBJ-007, OBJ-008, OBJ-009                 |
+| Sistema | No Funcionales (de desempeño)                            | Automatizadas           | OBJ-010, OBJ-011, OBJ-012, OBJ-013    
 
 ---
 
