@@ -55,6 +55,7 @@ Integrantes
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
 - [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
+- [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
 
 ## Sprint Backlog
 
