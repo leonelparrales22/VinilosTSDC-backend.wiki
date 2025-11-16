@@ -45,13 +45,34 @@ Además, pueden enriquecer la información del sistema al actualizar datos de ba
 ## 2. Contexto de la Estrategia de Pruebas
 
 ### 2.1. Objetivos
-- 1. Garantizar la confiabilidad funcional del sistema “Vinilos”, validando que todas las funcionalidades principales operen conforme a los requerimientos establecidos antes del cierre del ciclo de pruebas (30 de noviembre de 2025), para ofrecer una experiencia estable y sin fallos críticos al usuario final.
-- 2. Asegurar la integridad y coherencia de la información gestionada por la aplicación, verificando que los datos de álbumes, artistas y coleccionistas se mantengan correctos y consistentes a lo largo de las operaciones realizadas por los usuarios.
-- 3. Confirmar que la aplicación brinde una experiencia de usuario coherente y satisfactoria, priorizando la facilidad de navegación, la presentación clara de la información y la interacción intuitiva en dispositivos móviles.
-- 4. Minimizar el riesgo de incidentes en producción, identificando y comunicando oportunamente desviaciones de calidad que puedan afectar la funcionalidad o el rendimiento, contribuyendo a un lanzamiento confiable y sin reprocesos.
-- 5. Mantener la alineación entre la calidad técnica del producto y los objetivos del negocio, garantizando que los resultados de validación respalden las expectativas del cliente y fortalezcan la confianza en la solución entregada.
-- 6. Proveer visibilidad continua y trazable del estado de calidad, mediante indicadores de avance, cumplimiento de requerimientos y estabilidad funcional, para apoyar la toma de decisiones informadas por parte de todos los stakeholders.
-- 7. Promover la colaboración y mejora continua entre QA, desarrollo y dirección de producto, reduciendo progresivamente el tiempo de resolución de defectos y fortaleciendo la eficiencia del proceso de validación a lo largo del proyecto.
+
+OBJ-01 — Validar la funcionalidad del catálogo
+
+Validar que las funcionalidades de consulta del catálogo de álbumes, información detallada de un álbum, listado de artistas y listado de coleccionistas operen conforme a los requisitos funcionales establecidos durante el periodo de pruebas.
+
+OBJ-02 — Verificar la consistencia de datos
+
+Verificar que la información gestionada de álbumes, artistas, tracks y coleccionistas permanezca coherente, completa y actualizada después de ejecutar operaciones de consulta, creación y asociación.
+
+OBJ-03 — Validar la creación y administración musical
+
+Validar que las funcionalidades de crear álbumes y asociar tracks funcionen según los criterios de aceptación, garantizando que los datos se registren correctamente y se reflejen en los módulos correspondientes.
+
+OBJ-04 — Verificar la experiencia de usuario en dispositivos móviles
+
+Verificar que la navegación, tiempos de respuesta percibidos y visualización de la información en las pantallas principales cumplan con los criterios de usabilidad definidos para los dispositivos móviles seleccionados.
+
+OBJ-05 — Proveer visibilidad del estado de calidad
+
+Proveer visibilidad continua del estado del ciclo de pruebas mediante reportes periódicos sobre avance de ejecución, defectos encontrados, severidad y requerimientos cubiertos para apoyar la toma de decisiones del equipo.
+
+OBJ-06 — Validar el desempeño básico del sistema
+
+Validar que las funcionalidades críticas (consultas, carga de álbumes, acceso a detalles y administración de colecciones) cumplan los tiempos de respuesta y parámetros de rendimiento definidos para el entorno de pruebas.
+
+OBJ-07 — Verificar la interoperabilidad con los servicios backend
+
+Verificar que los servicios API consumidos por la aplicación móvil respondan correctamente, cumplan los contratos establecidos y soporten adecuadamente las funcionalidades durante el ciclo de validación.
 
 ### 2.2. Duración de la Iteración de Pruebas
 **Duración:** Periodo de 6 semanas, dividido en 3 iteraciones.  
