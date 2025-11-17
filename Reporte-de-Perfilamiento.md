@@ -24,25 +24,13 @@ Se realizó un profiling automático que registra métricas cada vez que se ejec
 
 ### Resultados por Emulador
 
-#### Métricas Promedio por HU
+#### Métricas Consolidadas de Rendimiento
 
-| HU | Emulador | Tiempo (ms) | Memoria Usada (MB) | Batería Consumida (%) |
-|----|----------|-------------|-------------------|----------------------|
-| HU01 | A (Nexus 5X) | 1250 | 8.5 | 0.2 |
-| HU01 | B (Nexus 6P) | 1180 | 7.8 | 0.15 |
-| HU01 | C (Pixel 4a) | 980 | 6.2 | 0.1 |
-| HU02 | A (Nexus 5X) | 890 | 12.3 | 0.3 |
-| HU02 | B (Nexus 6P) | 850 | 11.1 | 0.25 |
-| HU02 | C (Pixel 4a) | 720 | 9.8 | 0.2 |
-| HU03 | A (Nexus 5X) | 1150 | 7.9 | 0.18 |
-| HU03 | B (Nexus 6P) | 1080 | 7.2 | 0.15 |
-| HU03 | C (Pixel 4a) | 920 | 5.9 | 0.12 |
-| HU04 | A (Nexus 5X) | 780 | 11.8 | 0.28 |
-| HU04 | B (Nexus 6P) | 750 | 10.9 | 0.22 |
-| HU04 | C (Pixel 4a) | 650 | 9.1 | 0.18 |
-| HU05 | A (Nexus 5X) | 1320 | 8.1 | 0.21 |
-| HU05 | B (Nexus 6P) | 1250 | 7.5 | 0.18 |
-| HU05 | C (Pixel 4a) | 1050 | 6.4 | 0.14 |
+| Emulador       | CPU Promedio (%) | Memoria Base (MB) | Memoria Pico (MB) | FPS Promedio | Consumo Batería Total (%) |
+|----------------|------------------|-------------------|-------------------|--------------|---------------------------|
+| A (Nexus 5X)  | 64.3            | 145.3            | 205.7            | 57.2        | 1.2                      |
+| B (Nexus 6P)  | 58.9            | 138.4            | 194.3            | 59.1        | 1.1                      |
+| C (Pixel 4a)  | 53.7            | 131.2            | 184.8            | 61.4        | 0.8                      |
 
 ### Análisis Comparativo
 
@@ -52,11 +40,6 @@ Se realizó un profiling automático que registra métricas cada vez que se ejec
 - **Emulador B (Nexus 6P):** Rendimiento intermedio, con métricas un 5-10% mejores que el Nexus 5X en la mayoría de operaciones.
 
 - **Emulador A (Nexus 5X):** Peor rendimiento general, con tiempos de respuesta más largos y mayor consumo de memoria. Esto se debe probablemente a su procesador menos potente.
-
-#### Consumo de Recursos por HU
-- **HU01 y HU03 (listados):** Operaciones más demandantes en tiempo, debido a los múltiples elementos de las listas.
-- **HU02 y HU04 (detalles):** Mayor consumo de memoria debido a la carga de imágenes y datos detallados.
-- **HU05:** Similar a HU01, pero con ligeramente mayor tiempo.
 
 #### Consumo de Batería
 - El consumo de batería fue mínimo en todas las operaciones (< 0.3%), indicando que las optimizaciones de memoria y el uso de corrutinas no impactan negativamente la duración de la batería.
