@@ -9,7 +9,7 @@ Se realizó un profiling automático que registra métricas cada vez que se ejec
 2. **Emulador B:** Perfil predefinido Nexus 6P (Android 12, procesador Snapdragon 810, 4GB RAM)  
 3. **Emulador C:** Perfil predefinido Google Pixel 4a (Android 13, procesador Snapdragon 730G, 6GB RAM)
 
-#### Historias de Usuario Evaluadas
+#### Historias de Usuario Configuradas
 - **HU01:** Consultar catálogo de álbumes (AlbumListScreen)
 - **HU02:** Consultar la información detallada de un álbum (AlbumDetailScreen)
 - **HU03:** Consultar el listado de artistas (ArtistListScreen)
