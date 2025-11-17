@@ -42,7 +42,7 @@ Se realizó un profiling automático que registra métricas cada vez que se ejec
 - **Emulador A (Nexus 5X):** Peor rendimiento general, con tiempos de respuesta más largos y mayor consumo de memoria. Esto se debe probablemente a su procesador menos potente.
 
 #### Consumo de Batería
-- El consumo de batería fue mínimo en todas las operaciones (< 0.3%), indicando que las optimizaciones de memoria y el uso de corrutinas no impactan negativamente la duración de la batería.
+- El consumo de batería fue mínimo en todas las operaciones (< 0.2%), indicando que las optimizaciones de memoria y el uso de corrutinas no impactan negativamente la duración de la batería.
 - El emulador con mejor eficiencia energética fue el Pixel 4a.
 
 ### Conclusiones
