@@ -73,3 +73,12 @@ El perfilamiento demostró que las optimizaciones implementadas funcionan correc
 3. **Eficiencia de Memoria:** El consumo de memoria se mantuvo por debajo de 13MB por operación, con optimizaciones de cache funcionando correctamente.
 
 4. **Variabilidad por Perfil:** El emulador funcionaba mejor o peor dependiendo directamente del tipo de equipo que se simuló.
+
+## Anexos
+
+- [profiling_emulator_A.csv](https://drive.google.com/file/d/1oCuuKfBJYc_aGK7IzvMbev4Y3FZOUQ0-/view?usp=sharing)
+- [profiling_emulator_B.csv](https://drive.google.com/file/d/1nPZQUCTi60TVXyDj5GdXgxcfVcjnyFm3/view?usp=sharing)
+- [profiling_emulator_C.csv](https://drive.google.com/file/d/1gI_OaixxkEOYauh7AVwwurpDNnJVunG_/view?usp=sharing)
+
+
+
