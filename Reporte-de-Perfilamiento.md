@@ -35,7 +35,7 @@ Se realizó un profiling automático que registra métricas cada vez que se ejec
 ### Análisis Comparativo
 
 #### Rendimiento por Emulador
-- **Emulador C (Pixel 4a):** Obtuvo el mejor rendimiento general, con tiempos de respuesta entre 15-25% más rápidos que los otros emuladores. El consumo de memoria fue 20-30% menos (Su procesador es más eficiente y mayor cantidad de RAM)
+- **Emulador C (Pixel 4a):** Obtuvo el mejor rendimiento general, con tiempos de respuesta entre 15-20% más rápidos que los otros emuladores. El consumo de memoria fue 5-10% menos (Su procesador es más eficiente y mayor cantidad de RAM)
   
 - **Emulador B (Nexus 6P):** Rendimiento intermedio, con métricas un 5-10% mejores que el Nexus 5X en la mayoría de operaciones.
 
