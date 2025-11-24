@@ -58,6 +58,13 @@ Integrantes
 - [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 - [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
 
+### Semana 7
+
+- [Acta de reunión - Semana 6.pdf]()
+- [Retrospectiva Sprint 2](RetrospectivaSprint2)
+- [BurndownChart Sprint 2](BurndownChartSprint2)
+- [Diseño Arquitectura](DisenoArquitectura)
+
 ## Sprint Backlog
 
 [GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
