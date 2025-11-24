@@ -46,7 +46,7 @@ Integrantes
 
 - [Acta de reunión - Semana 5.pdf](https://github.com/user-attachments/files/23442904/Acta.de.reunion.-.Semana.5.pdf)
 - [Retrospectiva Sprint 1](RetrospectivaSprint1)
-- [BurndownChart Sprint 1](BurndownChart)
+- [Burndown Chart Sprint 1](BurndownChart)
 - [Diseño Arquitectura](DisenoArquitectura)
 
 ### Semana 6
@@ -62,7 +62,7 @@ Integrantes
 
 - [Acta de reunión - Semana 6.pdf]()
 - [Retrospectiva Sprint 2](RetrospectivaSprint2)
-- [BurndownChart Sprint 2](BurndownChartSprint2)
+- [Burndown Chart Sprint 2](BurndownChartSprint2)
 - [Diseño Arquitectura](DisenoArquitectura)
 
 ## Sprint Backlog
