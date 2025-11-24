@@ -2,7 +2,7 @@
 
 ## Gráfico desempeño
 
-<img width="677" height="306" alt="Sprint 2 - BurndownChart" src="https://github.com/user-attachments/assets/42077c9e-8314-4108-9979-fcda47f5ce9b" />
+<img width="674" height="320" alt="Sprint 2 - BurndownChart" src="https://github.com/user-attachments/assets/77bc9afb-ce06-4ae4-98a2-f12b94484769" />
 
 ## Reflexión sobre la actualización diaria y desempeño del Sprint 2
 
