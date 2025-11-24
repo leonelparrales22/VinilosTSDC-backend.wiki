@@ -60,7 +60,7 @@ Integrantes
 
 ### Semana 7
 
-- [Acta de reunión - Semana 7.pdf]()
+- [Acta de reunión - Semana 7.pdf](https://github.com/user-attachments/files/23700516/Acta.de.reunion.-.Semana.7.pdf)
 - [Retrospectiva Sprint 2](RetrospectivaSprint2)
 - [Burndown Chart Sprint 2](BurndownChartSprint2)
 - [Diseño Arquitectura](DisenoArquitectura)
