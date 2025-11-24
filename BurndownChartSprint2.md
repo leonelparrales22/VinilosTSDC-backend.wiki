@@ -1,4 +1,4 @@
-# Burndown Chart Sprint 1
+# Burndown Chart Sprint 2
 
 ## Gráfico desempeño
 
