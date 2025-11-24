@@ -31,7 +31,7 @@
 
 ### Semana 6
 
-- [Acta de reunion - Semana 6.pdf](https://github.com/user-attachments/files/23572055/Acta.de.reunion.-.Semana.6.pdf)
+- [Acta de Reunión S6](https://github.com/user-attachments/files/23572055/Acta.de.reunion.-.Semana.6.pdf)
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
