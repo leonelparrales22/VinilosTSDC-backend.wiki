@@ -1,8 +1,10 @@
-### Gráfico desempeño
+# Burndown Chart Sprint 1
+
+## Gráfico desempeño
 
 <img width="742" height="378" alt="Sprint 1 - BurndownChart" src="https://github.com/user-attachments/assets/75cc1da7-7e42-4112-95e2-3b34cf95ce45" />
 
-### Reflexión sobre la actualización diaria y desempeño del Sprint
+## Reflexión sobre la actualización diaria y desempeño del Sprint
 
 Aunque el Sprint tuvo un total de **13 puntos** y fue desarrollado por un equipo de 4 integrantes, el Burndown refleja que la carga de trabajo **no se actualizó día a día**. Se observan varios días sin reducción aparente de puntos y otros días con caídas grandes.
 
@@ -21,7 +23,7 @@ Esto no significa necesariamente que el equipo no haya trabajado, sino que:
    - Dar transparencia al Product Owner y al negocio.
    - Un Burndown actualizado día a día ofrece un reflejo más fiel del avance y ayuda al equipo a tomar mejores decisiones.
 
-### Tabla ejecución tareas
+## Tabla ejecución tareas
 
 Fecha | Ideal | Real 
 -- | -- | --
