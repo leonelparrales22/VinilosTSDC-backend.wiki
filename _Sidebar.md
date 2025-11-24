@@ -26,7 +26,7 @@
 
 - [Acta de Reunión S5](https://github.com/user-attachments/files/23442904/Acta.de.reunion.-.Semana.5.pdf)
 - [Retrospectiva Sprint 1](RetrospectivaSprint1)
-- [BurnDown Chart - Sprint1](BurnDownChart)
+- [Burndown Chart Sprint 1](BurnDownChartSprint1)
 - [Diseño Arquitectura](DisenoArquitectura)
 
 ### Semana 6
@@ -37,6 +37,13 @@
 - [Inventario Pruebas Sprint 2](InventarioPruebasSprint2)
 - [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 - [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
+
+### Semana 7
+
+- [Acta de Reunión S7]()
+- [Retrospectiva Sprint 2](RetrospectivaSprint2)
+- [Burndown Chart Sprint 2](BurnDownChartSprint2)
+- [Diseño Arquitectura](DisenoArquitectura)
 
 ## Sprint Backlog
 
