@@ -8,6 +8,7 @@
 - [Diagramas de Clases](DiagramaClases)
   - [Ir a diagrama Sprint 1](DiagramaClases#sprint-1)
   - [Ir a diagrama Sprint 2](DiagramaClases#sprint-2)
+  - [Ir a diagrama Sprint 3](DiagramaClases#sprint-3)
 
 ## Modelos de Información
 
