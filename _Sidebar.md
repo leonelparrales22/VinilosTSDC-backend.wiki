@@ -40,7 +40,7 @@
 
 ### Semana 7
 
-- [Acta de Reunión S7]()
+- [Acta de Reunión S7](https://github.com/user-attachments/files/23700516/Acta.de.reunion.-.Semana.7.pdf)
 - [Retrospectiva Sprint 2](RetrospectivaSprint2)
 - [Burndown Chart Sprint 2](BurnDownChartSprint2)
 - [Diseño Arquitectura](DisenoArquitectura)
