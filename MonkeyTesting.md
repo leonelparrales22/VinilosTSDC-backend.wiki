@@ -78,6 +78,10 @@ Durante la ejecución se observó:
 
 Estas observaciones sugieren que la app está **madura a nivel de rendimiento base**, cumpliendo con un estándar positivo para un uso cotidiano.
 
+### Evidencia Monkey
+
+* [Vídeo ejecución](https://drive.google.com/file/d/1IKlMoAyuXXl5Iewtho-fPut8OUtd7Wj2/view?usp=sharing)
+
 ## Reflexión y análisis
 
 El Monkey Testing es una herramienta útil para identificar problemas de **estabilidad**, pero no reemplaza las pruebas funcionales o de validación.
