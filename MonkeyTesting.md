@@ -64,7 +64,7 @@ En distintas pantallas donde se solicita escribir texto, se evidenció:
 
 Este tipo de defectos no genera un “crash”, pero sí es un **problema de usabilidad y validación**, fundamental para la experiencia del usuario.
 
-### Desbordamiento en campo de tipo input
+### Evidencia desbordamiento
 <img width="200" height="414" alt="Hallazgo desbordamiento" src="https://github.com/user-attachments/assets/18134b67-a80a-4572-8c34-7e4258181131" />
 
 ## Comportamiento general de la aplicación
