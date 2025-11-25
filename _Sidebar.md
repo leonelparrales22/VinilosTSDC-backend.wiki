@@ -45,6 +45,15 @@
 - [Burndown Chart Sprint 2](BurnDownChartSprint2)
 - [Diseño Arquitectura](DisenoArquitectura)
 
+### Semana 8
+
+- [Acta de Reunión S8]()
+- [Estrategía de Pruebas](EstrategiaPruebas)
+- [Diseño Arquitectura](DisenoArquitectura)
+- [Inventario Pruebas Sprint 3](InventarioPruebasSprint3)
+- [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
+- [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
+
 ## Sprint Backlog
 
 - [Sprint 1](Sprint-1)
