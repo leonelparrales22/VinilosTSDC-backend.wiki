@@ -67,7 +67,7 @@ Integrantes
 
 ### Semana 8
 
-- [Acta de reunion - Semana 8.pdf]()
+- [Acta de reunión - Semana 8.pdf](https://github.com/user-attachments/files/23756961/Acta.de.reunion.-.Semana.8.pdf)
 - [Estrategía de Pruebas](EstrategiaPruebas)
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 3](InventarioPruebasSprint3)
