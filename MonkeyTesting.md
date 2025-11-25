@@ -45,7 +45,7 @@ Este enfoque permite medir cómo la aplicación responde ante múltiples gestos 
 * El log del Monkey finalizó sin errores críticos.
 
 ### Logs Monkey
-<img width="1341" height="391" alt="Monkey Logs" src="https://github.com/user-attachments/assets/ac066109-1948-4004-8402-c51c72065803" />
+<img width="800" height="391" alt="Monkey Logs" src="https://github.com/user-attachments/assets/ac066109-1948-4004-8402-c51c72065803" />
 
 Estas señales indican que la aplicación mantiene buena estabilidad aun bajo interacciones intensas.
 
