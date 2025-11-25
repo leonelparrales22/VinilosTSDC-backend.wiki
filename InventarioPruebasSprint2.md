@@ -3,7 +3,7 @@
 ## Aplicación Bajo Prueba
 
 - Nombre App: VinilosTSDC
-- Versión: v1.0.0
+- Versión: v2.0.0
 
 ## Configuración del Ambiente
 
