@@ -65,6 +65,15 @@ Integrantes
 - [Burndown Chart Sprint 2](BurndownChartSprint2)
 - [Diseño Arquitectura](DisenoArquitectura)
 
+### Semana 8
+
+- [Acta de reunion - Semana 8.pdf]()
+- [Estrategía de Pruebas](EstrategiaPruebas)
+- [Diseño Arquitectura](DisenoArquitectura)
+- [Inventario Pruebas Sprint 3](InventarioPruebasSprint3)
+- [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
+- [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
+
 ## Sprint Backlog
 
 [GitHub Project Backlog HUs y Tareas](https://github.com/users/leonelparrales22/projects/2)
