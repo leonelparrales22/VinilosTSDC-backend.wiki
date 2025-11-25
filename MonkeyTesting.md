@@ -43,7 +43,9 @@ Este enfoque permite medir cómo la aplicación responde ante múltiples gestos 
 * No se generaron crashes, ni cierres inesperados.
 * No se reportaron **ANR (Application Not Responding)**.
 * El log del Monkey finalizó sin errores críticos.
-* _Nota: Adjuntar imagen del log aquí_
+
+### Logs Monkey
+<img width="1341" height="391" alt="Monkey Logs" src="https://github.com/user-attachments/assets/ac066109-1948-4004-8402-c51c72065803" />
 
 Estas señales indican que la aplicación mantiene buena estabilidad aun bajo interacciones intensas.
 
