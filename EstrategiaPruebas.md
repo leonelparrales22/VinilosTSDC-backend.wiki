@@ -191,7 +191,9 @@ Los recursos humanos y computacionales tienen un costo total combinado de:
 |---------|-----------------------------------------------------------|-------------------------|--------------------------------------------------------------------------------------------------|
 | Sistema | Funcionales de caja negra mixtas (positivas y negativas) | APIs de Automatización | OBJ-001, OBJ-002, OBJ-003, OBJ-004, OBJ-005, OBJ-006, OBJ-007, OBJ-008                          |
 | Sistema | Funcionales de caja negra mixtas (positivas y negativas) | Manual                  | OBJ-001, OBJ-002, OBJ-003, OBJ-004, OBJ-005, OBJ-006, OBJ-007, OBJ-008, OBJ-009                 |
-| Sistema | No Funcionales (de desempeño)                            | Automatizadas           | OBJ-010, OBJ-011, OBJ-012, OBJ-013    
+| Sistema | No Funcionales (de desempeño)                            | Automatizadas           | OBJ-010, OBJ-011, OBJ-012, OBJ-013
+ |Sistema | Funcionales | Automatizada (Monkey Testing) | OBJ-010, OBJ-011, OBJ-012, OBJ-013
+| Ssitema | Funcionales | Automatizada (Gui Ripper) | OBJ-010, OBJ-011, OBJ-012, OBJ-013
 
 ---
 ## 2.5. Descripción del análisis de desempeño
