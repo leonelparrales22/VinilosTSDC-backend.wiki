@@ -36,3 +36,18 @@ Los siguientes son los escenarios de prueba E2E implementados con la API de Jetp
 - [Screenshots ejecución test cases H06](https://drive.google.com/file/d/1omb82mD2m-K1nrW_7Kq7HFvxvrrajrv0/view?usp=sharing)
 
 <img width="911" height="160" alt="Consola Resultados Test Cases HU06" src="https://github.com/user-attachments/assets/fbd2b1a4-9d26-4d2b-a04d-0026f63834d1" />
+
+### Funcionalidades HU07 y HU08
+
+Los siguientes son los escenarios de prueba E2E implementados con la API de Jetpack Compose Test para la [HU07](https://github.com/users/leonelparrales22/projects/2/views/1?filterQuery=HU07&pane=issue&itemId=132420506&issue=leonelparrales22%7CVinilosTSDC-backend%7C7) y [HU08](https://github.com/users/leonelparrales22/projects/2/views/1?filterQuery=HU08&pane=issue&itemId=132420507&issue=leonelparrales22%7CVinilosTSDC-backend%7C8) trabajada en el [Sprint 3](https://github.com/leonelparrales22/VinilosTSDC-backend/wiki/Sprint-3).
+
+| ID | Descripción | Funcionalidad Asociada | Archivo de Pruebas |
+| -- | ----------- | ---------------------- | ------------------ |
+| HU07-HU08_TestCase1 | **Título**: Creación de álbum con 1 track.<br><br>Dado que se abre la aplicación por primera vez<br>Cuando se abre la pantalla de creación de albumes, al registrar el album "Metallica" con 1 track<br>Se espera la operación de creación sea exitosa.  | HU07-HU08 | Manual Test |
+| HU07-HU08_TestCase2 | **Título**: Creación de álbum con 2 tracks.<br><br>Dado que se abre la aplicación por primera vez<br>Cuando se abre la pantalla de creación de albumes, al registrar el album "Load" con 2 tracks<br>Se espera la operación de creación sea exitosa. | HU07-HU08 | Manual Test |
+
+**Evidencias de ejecución**
+
+- [Video ejecución tests case 1 HU07-H08](https://drive.google.com/file/d/1IamV_zxibW9l1WXFxyQjd388Ip-nNfpn/view?usp=sharing)
+- [Video ejecución tests case 2 HU07-H08](https://drive.google.com/file/d/1cJdopWIQAeN8St-5dN2Tct7k8Pd2jaSu/view?usp=sharing)
+- [Screenshots ejecución test cases H07-HU08](https://drive.google.com/file/d/13tlto_gouIv3Z_byipQpdnwZ0sDNdL0e/view?usp=sharing)
