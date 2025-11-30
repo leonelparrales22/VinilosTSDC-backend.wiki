@@ -72,6 +72,7 @@ Integrantes
 - [Diseño Arquitectura](DisenoArquitectura)
 - [Inventario Pruebas Sprint 3](InventarioPruebasSprint3)
 - [Pruebas de reconocimiento aleatorias](MonkeyTesting)
+- [Pruebas de reconocimiento aleatorias](sistematicExploration)
 - [Microoptimizaciones Realizadas](Microoptimizaciones-Realizadas)
 - [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
 
